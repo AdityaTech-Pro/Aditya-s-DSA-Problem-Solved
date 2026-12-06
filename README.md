@@ -36,6 +36,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1872-stone-game-viii](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1872-stone-game-viii/) | Hard |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -327,6 +328,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -456,6 +458,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1584-min-cost-to-connect-all-points](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2076-process-restricted-friend-requests/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Minimum Spanning Tree
 | Problem Name | Difficulty |
@@ -576,4 +579,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
