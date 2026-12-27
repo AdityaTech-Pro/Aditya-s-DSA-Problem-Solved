@@ -1,31 +1,32 @@
 class Solution {
     public int minEatingSpeed(int[] piles, int h) {
-        int n=piles.length;
-
         int min=1;
-        int max=Integer.MIN_VALUE;
-        for(int i=0; i<n; i++){
-            max=Math.max(max, piles[i]);
+        int max=Arrays.stream(piles).max().getAsInt();
+        int n=piles.length;
+        if(n==h){
+            return max;
         }
-    
+        
         int ans=max;
-        while(min <= max){
-            int k=min + (max-min)/2;                //mid
-            long hr=0;
+        while(min<=max){
+            int speed=min + (max-min)/2;
+            long time=0;
             for(int p:piles){
-                if(p%k==0){
-                    hr+=p/k;
-                }else{
-                    hr+=(p/k)+1;
+                if(p%speed == 0){
+                    time+= p/speed;
                 }
-                //if(hr>h) break;
+                else{
+                     time+=(p/speed) + 1;
+                }
             }
-            if(hr<=h){
-                ans=k;
-                max=k-1;
+            
+            if(time<=h){
+                ans=speed;
+                max=speed-1;
             }else{
-                min=k+1;
+                min=speed+1;
             }
+
         }
         return ans;
     }
