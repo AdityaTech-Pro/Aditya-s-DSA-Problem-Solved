@@ -12,11 +12,11 @@ class Solution {
             int speed=min + (max-min)/2;
             long time=0;
             for(int p:piles){
-                if(p%speed == 0){
-                    time+= p/speed;
+                if((double)((double)p/speed - (int)p/speed) > 0 ){
+                    time+=(p/speed) + 1;
                 }
                 else{
-                     time+=(p/speed) + 1;
+                    time+=p/speed;
                 }
             }
             
