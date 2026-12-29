@@ -5,17 +5,19 @@ class Solution {
         int idx=0;
         int ans=0;
         HashSet<Character> set=new HashSet<>();
-        //HashMap<Integer,
-        while(ans<n){
+        HashMap<Character,Integer>map=new HashMap<>();
+        while(idx<n){
             char c=s.charAt(idx);
             if(!set.contains(c)){
+                map.put(c,idx);
                 set.add(c);
                 count++;
             }else{
-                ans=Math.max(ans,count);
-                count=1;
-                set.empty();
+                count=0;
+                set.clear();
+                idx=map.get(c);
             }
+            ans=Math.max(ans,count);
             idx++;
         }
         return ans;
