@@ -1,7 +1,6 @@
 class Solution {
     public String kthDistinct(String[] arr, int k) {
         String ans="";
-        int n=arr.length;
         int count=0;
         HashMap<String, Integer> map=new HashMap<>();
         for(String s:arr){
