@@ -3,7 +3,7 @@ class Solution {
         String ans="";
         int n=arr.length;
         int count=0;
-        Map<String, Integer> map=new HashMap<>();
+        HashMap<String, Integer> map=new HashMap<>();
         for(String s:arr){
             map.put(s, map.getOrDefault(s,0)+1);
         }
