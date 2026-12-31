@@ -507,6 +507,7 @@
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1584-min-cost-to-connect-all-points](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
