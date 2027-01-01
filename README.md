@@ -118,6 +118,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/0278-first-bad-version/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1201-ugly-number-iii](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -656,4 +657,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/AdityaTech-Pro/Aditya-s-DSA-Problem-Solved/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
